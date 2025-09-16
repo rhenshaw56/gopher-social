@@ -1,0 +1,52 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, build output
+*.test
+*.out
+
+# Go build cache and compiled files
+*.o
+*.a
+*.lo
+*.la
+*.lai
+*.gch
+*.gcda
+*.gcno
+*.gcov
+*.hprof
+*.prof
+
+# Go workspace and module stuff
+/vendor/
+/bin/
+/build/
+/dist/
+/coverage/
+/tmp/
+
+# Go modules (if vendored)
+/go.sum
+
+# Logs
+*.log
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Env/config files
+.env
+.env.*
