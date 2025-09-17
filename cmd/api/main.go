@@ -1,10 +1,14 @@
 package main
 
-import "log"
+import (
+	"log"
+
+	"github.com/rhenshaw56/social/internal/env"
+)
 
 func main() {
 	cfg := config{
-		addr: ":8080",
+		addr: env.GetString("API_ADDR", ":8080"),
 	}
 	app := &application{
 		config: cfg,
