@@ -7,14 +7,25 @@ import (
 
 	"github.com/go-chi/chi/v5"
 	"github.com/go-chi/chi/v5/middleware"
+	"github.com/rhenshaw56/social/internal/store"
 )
+
+type dbConfig struct {
+	addr string
+	maxOpenConn int
+	maxIdleConn int
+	maxLifetime string
+}
+
 
 type application struct {
 	config config
+	store  *store.Storage
 }
 
 type config struct {
 	addr string
+	db dbConfig
 }
 
 func (app *application) mount() http.Handler {
